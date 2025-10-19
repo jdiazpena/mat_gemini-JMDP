@@ -1,0 +1,4 @@
+code-coverage/
+test-results/
+*.asv
+docs/

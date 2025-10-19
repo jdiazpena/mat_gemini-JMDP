@@ -1,0 +1,11 @@
+*.job
+*.job.*
+*.tar*
+
+build*/
+resources/project/
+*.asv
+*.m~
+
++gemini3d/+test/data/
++gemini3d/+test/ref_data.json
